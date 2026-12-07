@@ -38,6 +38,13 @@ jobs:
       command: custom
       customCommand: install --global mocha
 
+  # typescript
+  - task: Npm@1
+    displayName: Install TypeScript
+    inputs:
+      command: custom
+      customCommand: install --global typescript@5.6.3
+
   # npm install
   - task: Npm@1
     displayName: Install node_modules
